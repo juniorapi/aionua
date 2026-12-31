@@ -1,1 +1,1 @@
-{"destiny": {"total": 963, "light": 462, "dark": 501}, "origin": {"total": null, "is_online": true, "elyos": null, "asmo": null, "elyos_pct": null, "asmo_pct": null}, "euro": {"total": null, "is_online": null, "elyos_pct": null, "asmo_pct": null}, "updated_at": "2026-12-31T08:14:24Z"}
+{"destiny": {"total": 1435, "light": 658, "dark": 777}, "origin": {"total": 1055, "is_online": true, "elyos": 480, "asmo": 575, "elyos_pct": null, "asmo_pct": null}, "euro": {"total": null, "is_online": true, "elyos_pct": 57, "asmo_pct": 43}, "updated_at": "2026-12-31T16:28:51Z"}
